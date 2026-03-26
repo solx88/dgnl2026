@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ── Ocean Breeze Dark (tweakcn.com) ── */
+:root,
+[data-theme="dark"] {
+  --background:           oklch(0.2077 0.0398 265.7549);
+  --foreground:           oklch(0.8717 0.0093 258.3382);
+  --card:                 oklch(0.2795 0.0368 260.031);
+  --card-foreground:      oklch(0.8717 0.0093 258.3382);
+  --popover:              oklch(0.2795 0.0368 260.031);
+  --popover-foreground:   oklch(0.8717 0.0093 258.3382);
+  --primary:              oklch(0.7729 0.1535 163.2231);
+  --primary-foreground:   oklch(0.2077 0.0398 265.7549);
+  --secondary:            oklch(0.3351 0.0331 260.912);
+  --secondary-foreground: oklch(0.8717 0.0093 258.3382);
+  --muted:                oklch(0.2463 0.0275 259.9628);
+  --muted-foreground:     oklch(0.6200 0.0200 260.0000);
+  --accent:               oklch(0.3729 0.0306 259.7328);
+  --accent-foreground:    oklch(0.8717 0.0093 258.3382);
+  --destructive:          oklch(0.6368 0.2078 25.3313);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border:               oklch(0.3800 0.0280 258.0000);
+  --input:                oklch(0.3200 0.0300 262.0000);
+  --ring:                 oklch(0.7729 0.1535 163.2231);
+  --radius:               0.625rem;
+  --sidebar:              oklch(0.1800 0.0380 266.0000);
+  --sidebar-foreground:   oklch(0.8717 0.0093 258.3382);
+  --sidebar-border:       oklch(0.3200 0.0320 262.0000);
+}
+
+/* ── Ocean Breeze Light ── */
+[data-theme="light"] {
+  --background:           oklch(0.968 0.008 265.0);
+  --foreground:           oklch(0.200 0.030 265.0);
+  --card:                 oklch(1.000 0.000   0.0);
+  --card-foreground:      oklch(0.200 0.030 265.0);
+  --popover:              oklch(1.000 0.000   0.0);
+  --popover-foreground:   oklch(0.200 0.030 265.0);
+  --primary:              oklch(0.600 0.1535 163.2);
+  --primary-foreground:   oklch(1.000 0.000   0.0);
+  --secondary:            oklch(0.920 0.015 265.0);
+  --secondary-foreground: oklch(0.200 0.030 265.0);
+  --muted:                oklch(0.930 0.012 265.0);
+  --muted-foreground:     oklch(0.480 0.025 265.0);
+  --accent:               oklch(0.900 0.018 265.0);
+  --accent-foreground:    oklch(0.200 0.030 265.0);
+  --destructive:          oklch(0.580 0.210  25.0);
+  --destructive-foreground: oklch(1.000 0.000 0.0);
+  --border:               oklch(0.840 0.015 265.0);
+  --input:                oklch(0.870 0.012 265.0);
+  --ring:                 oklch(0.600 0.1535 163.2);
+  --radius:               0.625rem;
+  --sidebar:              oklch(0.945 0.015 265.0);
+  --sidebar-foreground:   oklch(0.200 0.030 265.0);
+  --sidebar-border:       oklch(0.820 0.015 265.0);
+}
+
+@theme inline {
+  --color-background:           var(--background);
+  --color-foreground:           var(--foreground);
+  --color-card:                 var(--card);
+  --color-card-foreground:      var(--card-foreground);
+  --color-popover:              var(--popover);
+  --color-popover-foreground:   var(--popover-foreground);
+  --color-primary:              var(--primary);
+  --color-primary-foreground:   var(--primary-foreground);
+  --color-secondary:            var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted:                var(--muted);
+  --color-muted-foreground:     var(--muted-foreground);
+  --color-accent:               var(--accent);
+  --color-accent-foreground:    var(--accent-foreground);
+  --color-destructive:          var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border:               var(--border);
+  --color-input:                var(--input);
+  --color-ring:                 var(--ring);
+  --color-sidebar:              var(--sidebar);
+  --color-sidebar-foreground:   var(--sidebar-foreground);
+  --color-sidebar-border:       var(--sidebar-border);
+  --radius-sm:  calc(var(--radius) - 4px);
+  --radius-md:  calc(var(--radius) - 2px);
+  --radius-lg:  var(--radius);
+  --radius-xl:  calc(var(--radius) + 4px);
+}
+
+/* ── Spacing scale ── */
+:root {
+  --spacing-xs:   0.25rem;   /*  4px */
+  --spacing-sm:   0.5rem;    /*  8px */
+  --spacing-md:   0.75rem;   /* 12px */
+  --spacing-base: 1rem;      /* 16px */
+  --spacing-lg:   1.5rem;    /* 24px */
+  --spacing-xl:   2rem;      /* 32px */
+  --spacing-2xl:  3rem;      /* 48px */
+
+  /* Page layout */
+  --page-padding-x: 1.5rem;  /* horizontal padding for page containers */
+  --page-padding-y: 1.5rem;  /* vertical padding for page containers */
+
+  /* Card / panel */
+  --card-padding:   1.5rem;  /* inner padding for card components */
+
+  /* Form elements */
+  --input-height:   2.75rem; /* 44px — comfortable tap target */
+  --input-px:       0.75rem; /* horizontal padding inside inputs */
+  --input-icon-pl:  2.5rem;  /* left padding when input has a leading icon */
+}
+
+/* ── Base reset ── */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  * { margin: 0; padding: 0; border-color: var(--color-border); }
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Input with leading icon: force padding-left override ── */
+.input-with-icon {
+  padding-left: var(--input-icon-pl) !important;
+}
